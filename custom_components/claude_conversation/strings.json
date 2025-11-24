@@ -1,0 +1,50 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Claude Conversation",
+        "description": "Configure Claude AI as your Home Assistant conversation agent.",
+        "data": {
+          "api_key": "Anthropic API Key",
+          "model": "Model",
+          "temperature": "Temperature",
+          "max_tokens": "Max Tokens",
+          "prompt": "System Prompt",
+          "attach_username": "Attach Username to Prompts"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Claude Conversation",
+        "description": "Update your Claude Conversation configuration.",
+        "data": {
+          "api_key": "Anthropic API Key",
+          "model": "Model",
+          "temperature": "Temperature",
+          "max_tokens": "Max Tokens",
+          "prompt": "System Prompt",
+          "attach_username": "Attach Username to Prompts"
+        }
+      }
+    },
+    "error": {
+      "invalid_api_key": "Invalid API key. Please check your Anthropic API key.",
+      "cannot_connect": "Unable to connect to Anthropic API. Please check your internet connection and try again."
+    },
+    "abort": {
+      "already_configured": "This integration is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "model": "Model",
+          "temperature": "Temperature",
+          "max_tokens": "Max Tokens",
+          "prompt": "System Prompt",
+          "attach_username": "Attach Username to Prompts"
+        }
+      }
+    }
+  }
+}

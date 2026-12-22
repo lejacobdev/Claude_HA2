@@ -1,0 +1,37 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Claude Conversation",
+                "description": "Richte Claude AI als Konversationsagenten für Home Assistant ein.",
+                "data": {
+                    "api_key": "Anthropic-API-Schlüssel",
+                    "model": "Modell",
+                    "temperature": "Temperatur",
+                    "max_tokens": "Maximale Tokenanzahl",
+                    "prompt": "Systemanweisung",
+                    "attach_username": "Benutzernamen in Prompts aufnehmen"
+                }
+            },
+            "reconfigure": {
+                "title": "Claude Conversation neu konfigurieren",
+                "description": "Aktualisiere die Einstellungen für Claude Conversation.",
+                "data": {
+                    "api_key": "Anthropic-API-Schlüssel",
+                    "model": "Modell",
+                    "temperature": "Temperatur",
+                    "max_tokens": "Maximale Tokenanzahl",
+                    "prompt": "Systemanweisung",
+                    "attach_username": "Benutzernamen in Prompts aufnehmen"
+                }
+            }
+        },
+        "error": {
+            "invalid_api_key": "Ungültiger API-Schlüssel. Prüfe deinen Anthropic-API-Schlüssel.",
+            "cannot_connect": "Die Anthropic-API ist nicht erreichbar. Prüfe deine Internetverbindung und versuche es erneut."
+        },
+        "abort": {
+            "already_configured": "Diese Integration ist bereits eingerichtet."
+        }
+    }
+}
